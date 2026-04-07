@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  letter-spacing: 0.01em;
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+}
+
+section {
+  background: #eff2f9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+}
+
+.card {
+  max-width: 1170px;
+  min-height: 800px;
+  box-shadow: 20px 20px 40px 0 rgba(81, 91, 117, 0.25);
+  background: #fff;
+  padding: 60px 0px 70px;
+  display: flex;
+}
+
+.product_img_block {
+  border-right: 2px solid rgba(20, 20, 20, 0.15);
+  min-width: 540px;
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+}
+
+.main_image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.preview_img-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.product_img_block_preview {
+  width: 80px;
+  height: 80px;
+  background: #fff;
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.selected {
+  box-shadow: 8px 8px 16px 0 rgba(81, 91, 117, 0.25);
+  background: #fff;
+}
+
+.product_info {
+  padding: 0 60px;
+  /* border: 1px solid green; */
+}
+
+.main-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+
+  color: rgba(20, 20, 20, 0.9);
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  color: rgba(20, 20, 20, 0.4);
+  margin-bottom: 60px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(20, 20, 20, 0.7);
+  margin: 60px 0px 65px;
+}
+
+.title {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  text-transform: uppercase;
+  color: rgba(20, 20, 20, 0.4);
+  margin-bottom: 20px;
+}
+
+.colors {
+  margin-bottom: 65px;
+}
+
+.color-items {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 40px;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 4px 0 rgba(81, 91, 117, 0.25);
+}
+
+.blue {
+  background: #013c7d;
+}
+
+.green {
+  background-color: #63cba7;
+}
+
+.red {
+  background-color: #d52f29;
+}
+
+.black {
+  background-color: #141414;
+}
+
+.yellow {
+  background-color: #f2c723;
+}
+
+li.selected {
+  width: 30px;
+  height: 30px;
+  padding: 7px;
+  border-radius: 50%;
+  fill: #fff;
+  box-shadow: 2px 2px 6px 0 rgba(81, 91, 117, 0.25);
+}
+
+.quantity-price {
+  display: flex;
+  /* gap: 173px; */
+}
+
+.quantity-price > div {
+  flex-grow: 1;
+}
+
+.quantity {
+  width: 80px;
+  border: none;
+
+  font-weight: 500;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgba(20, 20, 20, 0.8);
+
+  appearance: none;
+  background-image: url(assets/images/arrow.svg);
+  background-repeat: no-repeat;
+  background-position: right 0 top 50%;
+}
+
+.price {
+  font-weight: 500;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgba(20, 20, 20, 0.8);
+}
+
+.add_button {
+  width: 510px;
+  height: 70px;
+  background: #141414;
+
+  font-weight: 500;
+  font-size: 18px;
+  color: #fff;
+  margin-top: 75px;
+}
